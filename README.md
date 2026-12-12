@@ -10,10 +10,11 @@ A Python tool that reads a server log file, finds failed login attempts, and fla
 - Flags any IP with 3 or more failures as SUSPICIOUS
 
 ## Example output
+```
 192.168.1.5 -> 3
 SUSPICIOUS: 192.168.1.5
 172.16.0.9 -> 1
-
+```
 ## How to run
 python log_analyzer.py
 
